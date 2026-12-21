@@ -1,0 +1,28 @@
+print("Welcome to my adventure!")
+print("You are in a dark room.")
+print("1 - Turn on flashlight")
+print("2 - Open the window")
+
+choice = input("Choose: ")
+
+if choice == "1":
+    print("You found a secret door!")
+    print("1 - Open the door")
+    print("2 - Go back")
+
+    door = input("Choose: ")
+
+    if door == "1":
+        print("You found a treasure!")
+        print("Congratulations! You are rich!")
+    else:
+        print("You went back!")
+
+elif choice == "2":
+    print("Fresh air entered the room!")
+    print("The end!")
+
+else:
+    print("Invalid choice!")
+
+print("The adventure continues!")
